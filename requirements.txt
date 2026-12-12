@@ -1,0 +1,7 @@
+tensorflow[and-cuda]==2.20.0
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyterlab
+ipykernel
